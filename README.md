@@ -13,6 +13,31 @@ Tenho interesse em desenvolvimento de software, sistemas embarcados, eletrônica
 - **Técnico em Desenvolvimento de Sistemas** — Instituto Federal do Pará (IFPA).
 
 ---
+---
+
+# 🛠️ Tecnologias e Ferramentas
+
+### 💻 Linguagens de programação
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### ⚙️ Hardware
+
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Eletrônica](https://img.shields.io/badge/Eletrônica-1686C9?style=for-the-badge)
+![Integração Hardware e Software](https://img.shields.io/badge/Robótica_Educacional-16865B?style=for-the-badge)
+
+### 🔧 Ferramentas e tecnologias
+
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-333333?style=for-the-badge&logo=json&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![SUMO](https://img.shields.io/badge/SUMO-4B8B3B?style=for-the-badge)
+---
 
 # 🇧🇷 Projetos e Experiências
 
