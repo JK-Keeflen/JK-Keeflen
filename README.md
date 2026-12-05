@@ -1,5 +1,5 @@
 
-# Olá! Eu sou Jessica de Keeflen, mas pode me chamar de JK! 👋
+# Olá! Eu sou Jessica de Keeflen, mas pode me chamar de JK!
 
 🎓 Estudante do 7º semestre de Engenharia de Computação na Universidade Federal do Pará (UFPA), com formação técnica em Desenvolvimento de Sistemas pelo IFPA.
 
